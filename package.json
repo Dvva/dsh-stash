@@ -1,6 +1,6 @@
 {
   "name": "dsh-stash",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "积压篮：输入框旁一键压住零散文本，按会话分别积攒，之后合并发送",
   "type": "module",
   "main": "./lib/index.js",
