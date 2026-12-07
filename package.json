@@ -1,0 +1,40 @@
+{
+  "name": "dsh-stash",
+  "version": "0.2.0",
+  "description": "积压篮：输入框旁一键压住零散文本，按会话分别积攒，之后合并发送",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "stash",
+    "draft",
+    "composer"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dvva/dsh-stash.git"
+  },
+  "homepage": "https://github.com/Dvva/dsh-stash"
+}
